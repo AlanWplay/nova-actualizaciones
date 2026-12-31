@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.9",
-  "notas": "mejoras en la voz",
-  "archivo": "apk/Nova-12.apk",
-  "sha256": "24361888af042184ca28e9260f1fb6ff321ed6c2fade66338255799f6fa9d35d",
-  "fecha": "2026-12-31T20:01:51.455Z"
+  "versionCode": 13,
+  "versionName": "3.0",
+  "notas": "mejoras en la asistente de voz",
+  "archivo": "apk/Nova-13.apk",
+  "sha256": "95ca6b7fccd59cf7aa4b72172c8dbad3838520967ac594350f291f7cd7b4f87f",
+  "fecha": "2026-12-31T20:15:03.152Z"
 }
