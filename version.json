@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "3.1",
-  "notas": "agrega nuevas frases",
-  "archivo": "apk/Nova-14.apk",
-  "sha256": "86d8289106978eb5ed129103daa7f37bd821c04489ffd3d87e581575cea0a81f",
-  "fecha": "2026-12-31T20:23:33.980Z"
+  "versionCode": 15,
+  "versionName": "3.2",
+  "notas": "mejoras para la asistente",
+  "archivo": "apk/Nova-15.apk",
+  "sha256": "20db4153167a745b5c9a0642ca95229b9e34c845d296a29beb391b3bc1a1d016",
+  "fecha": "2026-12-31T21:15:46.946Z"
 }
